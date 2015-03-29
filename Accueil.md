@@ -15,7 +15,8 @@ Logiciels nécessaires
 * [Media Subtitler](http://www.divxland.org/en/media-subtitler/) pour synchroniser les sous-titres
 * [Note Pad++](http://notepad-plus-plus.org/fr/) pour convertir en UTF-8 et respecter les accents sur tous les ordinateurs.
 
-
+Étapes
+------
 * [Rédaction des sous-titres](sous-titres)
 * [Synchroniser les sous-titres avec la vidéo]
 * [Attention aux accents]
