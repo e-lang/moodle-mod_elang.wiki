@@ -1,3 +1,3 @@
 Welcome to the moodle-mod_elang wiki!
 
-* [Français](fr-FR.md)
+* [Français](fr-FR)
