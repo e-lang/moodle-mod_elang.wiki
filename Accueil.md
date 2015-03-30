@@ -1,7 +1,7 @@
 Pour créer une activité _Paysage d'écoute_ sur Moodle synchronisant une vidéo et un texte à trous, il faut :
 
-1. une (des) vidéo(s) au format `webm`, `ogv` et `mp4` (possibilité de convertir la vidéo d'origine)
-2. des sous-titres spécifiant les codes temporels pour permettre aux phrases de s'enchaîner correctement
+1. une (des) vidéo(s) au format `webm`, `ogv` et `mp4` (possibilité de convertir la vidéo d'origine) ;
+2. des sous-titres spécifiant les codes temporels pour permettre aux phrases de s'enchaîner correctement.
 
 Les documents seront déposés sur Moodle pour **créer des exercices de textes à trous**.
 
