@@ -1,9 +1,6 @@
 Rédiger les sous-titres
 -----------------------
 
-* Ouvrir l'outil `NotePad++` de votre ordinateur
-* Rédiger les phrases en suivant 2 règles
-  - Règle N°1 : ne pas dépasser 60 ou 70 caractères espaces compris par ligne.
-  - Règle N°2 : pour afficher deux ligne sur un seul écran (lorsque le texte est long) placer un signe _barre verticale_ (une barre verticale |) au milieu de la ligne.
-* Placer entre crochets ou entre accolades les termes que l'apprenant devra trouver.
-* Enregistrer le document au format `.txt`
+Les sous-titres sont réalisés en utilisant le logiciel de sous-titrage dépendant du système d'exploitation. Les textes placés entre accolades ou entre crochets seront à deviner par l'étudiant. Les crochets permettent à l'étudiant de demander de l'aide alors que les accolades ne le permettent pas. Le fichier de sous-titres devra être enregistré au format `vtt`o ou `srt` en utilisant l'encodage `UTF-8`.
+
+Il est possible par la suite de modifier ce fichier à l'aide d'un éditeur de texte.
