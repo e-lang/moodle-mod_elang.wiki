@@ -22,6 +22,6 @@ Logiciels nécessaires
 
 Étapes
 ------
-* [Rédaction des sous-titres](sous-titres)
+* [Rédaction des sous-titres](Rédaction-des-sous-titres)
 * [Attention aux accents]
 * [Exploiter ses ressources avec E-Lang]
