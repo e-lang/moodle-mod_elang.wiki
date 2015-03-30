@@ -15,7 +15,7 @@ Logiciels nécessaires
   - Windows: [`Subtitle Edit`](http://www.nikse.dk/subtitleedit/)
   - Linux: `Gnome Subtitles`
   - Mac: 
-* un éditeur de texte pour convertir en UTF-8 et respecter l'encodage des accents.
+* un éditeur de texte pour convertir en `UTF-8` et respecter l'encodage des accents.
   - Windows: [`NotePad++`](http://notepad-plus-plus.org/fr/)
   - Linux: `gedit`
   - Mac: `Fraise`
