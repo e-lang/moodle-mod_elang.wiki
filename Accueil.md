@@ -24,4 +24,4 @@ Logiciels nécessaires
 ------
 * [Rédaction des sous-titres](Rédaction-des-sous-titres)
 * [Attention aux accents](Attention-aux-accents)
-* [Exploiter ses ressources avec E-Lang]
+* [Exploiter ses ressources avec E-Lang](Exploiter-ses-ressources-avec-E-Lang)
