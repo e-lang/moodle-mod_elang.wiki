@@ -10,13 +10,18 @@ Ce tutoriel va vous guider pas à pas dans la réalisation de cet exercice inter
 Logiciels nécessaires
 ---------------------
 
-* [NotePad++](http://notepad-plus-plus.org/fr/) pour convertir en UTF-8 et respecter les accents sur tous les ordinateurs.
-* [MiroVideo Converter](http://www.mirovideoconverter.com/) pour convertir la vidéo si nécessaire
-* [Media Subtitler](http://www.divxland.org/en/media-subtitler/) pour synchroniser les sous-titres
+* un logiciel de conversion de vidéo supportant les formats `ogv`,  `webm` et `mp4`. `vlc` réalise très bien cette tache.
+* Un logiciel d'édition des sous-titres
+  - Windows: [`Subtitle Edit`](http://www.nikse.dk/subtitleedit/)
+  - Linux: `Gnome Subtitles`
+  - Mac: 
+* un éditeur de texte pour convertir en UTF-8 et respecter l'encodage des accents.
+  - Windows: [`NotePad++`](http://notepad-plus-plus.org/fr/)
+  - Linux: `gedit`
+  - Mac: `Fraise`
 
 Étapes
 ------
 * [Rédaction des sous-titres](sous-titres)
-* [Synchroniser les sous-titres avec la vidéo]
 * [Attention aux accents]
 * [Exploiter ses ressources avec E-Lang]
