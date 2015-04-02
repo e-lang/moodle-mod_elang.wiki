@@ -14,7 +14,7 @@ Logiciels nécessaires
 * Un logiciel d'édition des sous-titres
   - Windows: [`Subtitle Edit`](http://www.nikse.dk/subtitleedit/)
   - Linux: `Gnome Subtitles`
-  - Mac: 
+  - Mac: Kolibri
 * un éditeur de texte pour convertir en `UTF-8` et respecter l'encodage des accents.
   - Windows: [`NotePad++`](http://notepad-plus-plus.org/fr/)
   - Linux: `gedit`
