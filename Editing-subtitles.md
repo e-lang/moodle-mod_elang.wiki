@@ -2,4 +2,4 @@ Subtitles are realized using the subtitle software corresponding to the operatin
 
 It is possible to modify this file using a text editor software.
 
-* [Next step](Accents-and-special-characters)
+[Next step](Accents-and-special-characters)
