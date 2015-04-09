@@ -1,7 +1,7 @@
 Several files are needed in order to creaty your Moodle activity with E-Lang:
 
 * Video files in the formats `.webm`, `.ogv`, `.mp4`. These are necessary for working correctle with the three main browser systems. Some of them accept only one of the mentioned file types.
-* Th subtitle file `.srt` or `.vtt`, `UTF-8` encoded.
+* Th subtitle file `.srt` or `.vtt`, using `UTF-8` encoding.
 
 Creating an interactive activity on Moodle
 ------------------------------------------
