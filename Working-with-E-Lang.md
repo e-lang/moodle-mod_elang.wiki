@@ -7,7 +7,7 @@ Creating an interactive activity on Moodle
 ------------------------------------------
 Demonstration site
 
-* Add an activity « Paysage d’écoute » in your course
-* Complete « paramètres généraux » (Title and Description)
-* Insert the files (Videos and subtitles, or possibly a poster)
-* Click on Register and show or Register and go to Course
+* Add an activity _Paysage d’écoute_ in your course
+* Complete general parameters (**Title** and **Description**)
+* Insert the files (**Videos** and **subtitles**, or possibly a **poster**)
+* Click on **Save and return to course** or **Save and display**
