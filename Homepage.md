@@ -18,3 +18,8 @@ Software needed
  - Windows : [Note Pad++](http://notepad-plus-plus.org/fr/)
  - Linux : gedit
  - Mac : Fraise (Kolibri does the job automatically)
+
+Steps
+-----
+
+* [Editing subtitles](Editing-subtitles)
