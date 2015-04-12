@@ -1,4 +1,4 @@
 Welcome to the moodle-mod_elang wiki!
 
-* [Anglais](Homepage)
+* [English](Homepage)
 * [Français](Accueil)
