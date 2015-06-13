@@ -1,27 +1,27 @@
-To create an activity _Listening landscapes_ on Moodle synchronizing a video file and a gap exercise, you need :
+Um die Aktivität _Hör-Garten_ in Moodle, welche ein untertiteltes Video mit einer Lückentext-Übung verbindet,  erfolgreich anzulegen, benötigen Sie:
 
-1. one or more video files - format `webm`, `ogv` and `mp4` (possibility to convert them)
-2. subtitles specifying time codes to permit a correct alignment of phrases
+1. ein oder mehrere Video-Dateien in den Formaten `webm`, `ogv` oder `mp4`
+2. Untertitel-Daten, welche die Zeit-Indizes beiinhalten und somit die einzelnen Textzeilen zur korrekten Zeit einblenden
 
-The files are uploaded on Moodle in order to create **gap exercises**.
+Die Dateien werden in Moodle hochgeladen, um diese **Lücken-Übung** zu erstellen.
 
 This tutorial will guide you step by step in the realization of this interactive exercise.
 
-Software needed
----------------
-* A conversion software supporting formats `ogv`, `webm` and `mp4`.  `VLC` is fine.
-* A subtitle editing software
-  - Windows : [Subtitle Edit](http://www.nikse.dk/subtitleedit/)
+Benötigte Software
+------------------
+* ein Programm zur Konvertierung von Videos in die unterstützten Formate `ogv`, `webm` und `mp4`.  [XMediaRecode](http://www.xmedia-recode.de/) oder der [VLC](http://www.videolan.org/vlc/) können dafür genutzt werden.
+* eine Bearbeitungssoftware für Untertitel
+  - Windows : z.B. [Subtitle Workshop](http://subworkshop.sourceforge.net/) oder [Subtitle Edit](http://www.nikse.dk/subtitleedit/)
   - Linux : Gnome Subtitles
   - Mac : Kolibri
-* A text editor in order to convert the files to format `UTF-8` for correct editing of accents
+* ein Text-Editor, um die Untertitel-Datei ggf. nachzubearbeiten und mittels `UTF-8` zu kodieren
  - Windows : [Note Pad++](http://notepad-plus-plus.org/fr/)
  - Linux : gedit
- - Mac : Fraise (Kolibri does the job automatically)
+ - Mac : Fraise (Kolibri erzeugt automatisch Dateien, die in `UFT-8` kodiert sind)
 
-Steps
------
+Bearbeitungsschritte
+--------------------
 
-* [Editing subtitles](Editing-subtitles)
-* [Accents and special characters](Accents-and-special-characters)
-* [Working with E-Lang](Working-with-E-Lang)
+* [Untertitel erstellen und bearbeiten](Editing-subtitles)
+* [Umlaute und Sonderzeichen](Accents-and-special-characters)
+* [Arbeiten mit _Hör-Garten_](Working-with-E-Lang)
