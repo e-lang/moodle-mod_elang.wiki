@@ -12,7 +12,7 @@ Logiciels nécessaires
 
 * un logiciel de conversion de vidéo supportant les formats `ogv`,  `webm` et `mp4`. `vlc` réalise très bien cette tache.
 * Un logiciel d'édition des sous-titres
-  - Windows: [`Subtitle Edit`](http://www.nikse.dk/subtitleedit/)
+  - Windows: [`Subtitle Workshop`](http://subworkshop.sourceforge.net/) [`Subtitle Edit`](http://www.nikse.dk/subtitleedit/)
   - Linux: `Gnome Subtitles`
   - Mac: Kolibri
 * un éditeur de texte pour convertir en `UTF-8` et respecter l'encodage des accents.
