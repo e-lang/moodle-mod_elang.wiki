@@ -22,6 +22,6 @@ Benötigte Software
 Bearbeitungsschritte
 --------------------
 
-* [Untertitel erstellen und bearbeiten](Editing-subtitles)
+* [Untertitel erstellen und bearbeiten](Untertitel-erstellen-und-bearbeiten)
 * [Umlaute und Sonderzeichen](Accents-and-special-characters)
 * [Arbeiten mit _Hör-Garten_](Working-with-E-Lang)
