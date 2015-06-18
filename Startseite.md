@@ -5,7 +5,7 @@ Um die Aktivität _Hör-Garten_ in Moodle, welche ein untertiteltes Video mit ei
 
 Die Dateien werden in Moodle hochgeladen, um diese **Lücken-Übung** zu erstellen.
 
-This tutorial will guide you step by step in the realization of this interactive exercise.
+Dieses Tutorial leitet Sie Schritt für Schritt durch die Erstellung dieser interaktiven übungsorm.
 
 Benötigte Software
 ------------------
