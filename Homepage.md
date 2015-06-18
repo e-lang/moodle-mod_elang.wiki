@@ -11,7 +11,7 @@ Software needed
 ---------------
 * A conversion software supporting formats `ogv`, `webm` and `mp4`.  `VLC` is fine.
 * A subtitle editing software
-  - Windows : [Subtitle Edit](http://www.nikse.dk/subtitleedit/)
+  - Windows : [`Subtitle Workshop`](http://subworkshop.sourceforge.net/) [Subtitle Edit](http://www.nikse.dk/subtitleedit/)
   - Linux : Gnome Subtitles
   - Mac : Kolibri
 * A text editor in order to convert the files to format `UTF-8` for correct editing of accents
