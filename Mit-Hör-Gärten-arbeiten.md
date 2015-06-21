@@ -1,25 +1,25 @@
-Several files are needed in order to creaty your Moodle activity with E-Lang:
+Um mit dem Modul _Hör-Garten_ zu arbeiten, sind verschiedene Dateien notwendig:
 
-* Video files in the formats `.webm`, `.ogv`, `.mp4`. These are necessary for working correctle with the three main browser systems. Some of them accept only one of the mentioned file types.
-* Th subtitle file `.srt` or `.vtt`, using `UTF-8` encoding.
+* Video-Dateien  in den Formaten `.webm`, `.ogv` und `.mp4`. Diese sind notwendig, da einige der aktuellen Browser nicht jedes der erwähnten Dateiformate unterstützt.
+* die Untertitel-Datei im `.srt`- oder `.vtt`-Format, möglichst in `UTF-8` kodiert.
 
-Creating an interactive activity on Moodle
-------------------------------------------
+Einen _Hör-Garten_ in Moodle anlegen
+------------------------------------
 
-* Add an activity _Listening landscape_ in your course
-* Complete general parameters (**Title** and **Description**)
-* Insert the files (**Videos** and **subtitles**, or possibly a **poster**)
-* Click on **Save and return to course** or **Save and display**
+* Legen Sie eine Aktivität _Hör-Garten_ in Ihrem Kurs an
+* Füllen Sie die allgemeinen Einstellungen (**Titel** und **Beschreibung**) aus
+* Laden Sie die Dateien hoch (**Videos** und **Untertitel**, oder möglicherweise auch ein **Poster**)
+* Klicken Sie auf **Spreichern und zum Kurs** oder **Speichern und anzeigen**
 
-Result
-------
-[Demonstration site](http://e-lang.chdemko.com)
+Ergebnis
+--------
+[Demo mit der Aktivität](http://e-lang.chdemko.com)
 
-* The student can choose one or another sequence s/he wants to view/listen to carefully.
-* The student can view the whole video file by deselecting a specific sequence
-* In order to valid his/her response, the student presses `Enter`
-* Certain zones have a help button: the student can ask for help
-* When the responses are entered, the informations associated with a sequence (`state`) are updated as well as the global ones.
-* Finally, the student can get a `.pdf` version of the exercise by clicking on the button `Get a pdf Version`
+* die Teilnehmer können sich die eine oder andere Gesprächsequenz auswählen, die sie eingehender hören möchten
+* die Teilnehmer können sich das gesamte Video ansehen, in dem sie die Sequenz wieder abwählenspecific sequence
+* um eine ausgefüllte Lücke überprüfen zu lassen, muss ein Teilnehmer `Enter` drücken
+* einige Lücken haben einen Hilfe-Button; die Teilnehmer können sich damit Hilfe einholen
+* wenn die Antwort eingegeben ist, werden der Status der einzelnen Sequenz sowie der gesamten Aktivität aktualisiert
+* schließlich ist es den Teilnehmern möglich, eine PDF-Version des Textes herunterzuladen, in dem diese auf `PDF herunterladen` klicken
 
 ![Paysage d'écoute](images/result.png)
