@@ -17,7 +17,7 @@ Result
 
 * The student can choose one or another sequence s/he wants to view/listen to carefully.
 * The student can view the whole video file by deselecting a specific sequence
-* In order to valid his/her response, the student presses `Enter`
+* In order to validate his/her response, the student presses `Enter`
 * Certain zones have a help button: the student can ask for help
 * When the responses are entered, the informations associated with a sequence (`state`) are updated as well as the global ones.
 * Finally, the student can get a `.pdf` version of the exercise by clicking on the button `Get a pdf Version`
