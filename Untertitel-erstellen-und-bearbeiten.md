@@ -1,11 +1,14 @@
-Subtitles are realized using the subtitle software corresponding to the operating system. Put the script parts which should be filled in by your students between brackets or curly brackets . Brackets allows students to ask for help (curly brackets doesn’t permit this). You can add a link for further information using parenthesis inside the brackets:
+Sie können die benötigte Untertitel-Datei mithilfe einer Subtitle-Software, die für das von Ihnen genutzte Betriebssystem zur Verfügung steht, erstellen. Setzen Sie die Teile des Skripts, welche Ihren Teilnehmern als Lücken zur Verfügung stehen sollen in die entsprechenden Klammern:
+* `Text mit [Lücke] mit Hilfe`, d.h. die Teilnehmenden können die Lücke auch per Klick vom Computer ausfüllen lassen
+* `Text mit {Lücke} ohne Hilfe-Option`
+Sie können ebenso einen Link zu weiteren Informationen mithilfe von runden Klammern `(URL)`innerhalb der Klammern einfügen, sodass beim Zeigen mit der Maus auf die Lücke ein Popup-Fenster mit den verlinkten Inhalten erscheint:
 
 ~~~
-[text to guess (http://link.to)]
+Dies ist der [zu ergänzende Text (http://hier-gibts-dazu.info)]
 ~~~
 
-The subtitle file must be saved to format `.vtt` or `.srt` using the `UTF-8` code.
+Die Untertiteldatei muss im _Web Video Text Tracks_-Format `.vtt` oder im _SubRip Text_-Format `.srt` als `UTF-8`-enkodierter Text gespeichert werden.
 
-It is possible to modify this file using a text editor software.
+Es ist möglich, diese Untertiteldateien auch nachträglich mithilfe eines geeigneten Texteditors zu bearbeiten und zu konvertieren.
 
-[Next step](Accents-and-special-characters)
+[Weiter](Fremde-Sprachen,-Umlaute,-Sonderzeichen)
